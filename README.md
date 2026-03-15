@@ -1,6 +1,11 @@
 <div align="center">
 
-![ft_transcendence banner](frontend/src/lib/assets/Banner.png)
+![ft_transcendence banner](frontend/src/lib/assets/Banner.png)<br>
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
 _This project has been created as part of the 42 curriculum by [vvobis](https://github.com/vman101), [shaintha](https://github.com/StephanHainthaler), [khuk](https://github.com/catherine21550), [pgober](https://github.com/krissiliv), [juitz](https://github.com/JayuSC2)._
 
